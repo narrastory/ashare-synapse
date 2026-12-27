@@ -1,0 +1,8 @@
+* text=auto eol=lf
+/ai/models/** -text whitespace=cr-at-eol
+/ai_v2/models/** -text whitespace=cr-at-eol
+/ai_v2/reference/models/** -text whitespace=cr-at-eol
+/ai_v2/manifest.json -text whitespace=cr-at-eol
+*.cbm binary
+*.ubj binary
+*.pt binary

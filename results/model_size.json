@@ -1,0 +1,23 @@
+{
+  "networks": {
+    "experts_143": 74652,
+    "experts_2381": 74652,
+    "experts_947": 74652,
+    "encoder": 33958,
+    "tabular": 47613
+  },
+  "neural_parameters": 305527,
+  "ensembles": {
+    "path": 95,
+    "peer": 155,
+    "reward": 125,
+    "market": 45,
+    "rank": 74,
+    "risk": 82,
+    "sector": 65,
+    "up": 76
+  },
+  "tree_count": 717,
+  "deployment_files": 31,
+  "deployment_bytes": 2407224
+}

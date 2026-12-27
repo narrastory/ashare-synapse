@@ -1,0 +1,57 @@
+{
+  "hk": {
+    "series": 37,
+    "valid": 157932,
+    "flagged": 139
+  },
+  "overseas": {
+    "series": 26,
+    "valid": 185306,
+    "flagged": 366
+  },
+  "indices": {
+    "series": 51,
+    "valid": 398259,
+    "flagged": 5123
+  },
+  "rates": {
+    "series": 4,
+    "valid": 37123,
+    "flagged": 133
+  },
+  "archive": {
+    "series": 5411,
+    "valid": 22593306,
+    "flagged": 69
+  },
+  "company": {
+    "series": 186,
+    "valid": 1212053,
+    "flagged": 4
+  },
+  "fund": {
+    "series": 145,
+    "valid": 746731,
+    "flagged": 0
+  },
+  "fx": {
+    "series": 23,
+    "valid": 140499,
+    "flagged": 7627
+  },
+  "crypto": {
+    "series": 4,
+    "valid": 15638,
+    "flagged": 0
+  },
+  "commodity": {
+    "series": 16,
+    "valid": 98542,
+    "flagged": 8409
+  },
+  "indicator": {
+    "series": 106,
+    "valid": 707281,
+    "flagged": 32852
+  }
+}

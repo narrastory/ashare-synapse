@@ -1,0 +1,117 @@
+{
+  "archive": 6009,
+  "valid": 26292670,
+  "us": 5594,
+  "usrows": 23798678,
+  "early": "1919-01-01",
+  "last": "2026-12-26",
+  "excluded": 54722,
+  "quotes": 5903,
+  "fred": 85,
+  "cboe": 21,
+  "missing": 23,
+  "graph_series": 173,
+  "themes": 26,
+  "macro": 8,
+  "crosschecks": [
+    {
+      "asset": "^GSPC",
+      "other": "fred_SP500",
+      "common": 2512,
+      "first": "2016-12-27",
+      "end": "2026-12-23",
+      "within_one_per_mille": 0.9996019108280255,
+      "over_one_percent": 0,
+      "max_error": 0.0011893436495267196
+    },
+    {
+      "asset": "^IXIC",
+      "other": "fred_NASDAQCOM",
+      "common": 9314,
+      "first": "1990-01-02",
+      "end": "2026-12-24",
+      "within_one_per_mille": 0.973480781619068,
+      "over_one_percent": 16,
+      "max_error": 0.013596234042628663
+    },
+    {
+      "asset": "^NDX",
+      "other": "fred_NASDAQ100",
+      "common": 9313,
+      "first": "1990-01-02",
+      "end": "2026-12-24",
+      "within_one_per_mille": 0.9551165038118758,
+      "over_one_percent": 38,
+      "max_error": 0.024426051762419854
+    },
+    {
+      "asset": "^SOX",
+      "other": "fred_NASDAQSOX",
+      "common": 5487,
+      "first": "2004-09-02",
+      "end": "2026-12-24",
+      "within_one_per_mille": 0.9409513395297977,
+      "over_one_percent": 257,
+      "max_error": 0.06921135936826772
+    },
+    {
+      "asset": "^VIX",
+      "other": "cboe_VIX",
+      "common": 9313,
+      "first": "1990-01-02",
+      "end": "2026-12-24",
+      "within_one_per_mille": 0.9983893482229143,
+      "over_one_percent": 4,
+      "max_error": 0.14695950671359226
+    },
+    {
+      "asset": "^DJI",
+      "other": "fred_DJIA",
+      "common": 2513,
+      "first": "2016-12-27",
+      "end": "2026-12-24",
+      "within_one_per_mille": 1.0,
+      "over_one_percent": 0,
+      "max_error": 0.0004219087802042054
+    },
+    {
+      "asset": "^N225",
+      "other": "fred_NIKKEI225",
+      "common": 9067,
+      "first": "1990-01-04",
+      "end": "2026-12-25",
+      "within_one_per_mille": 1.0,
+      "over_one_percent": 0,
+      "max_error": 3.689050346089573e-06
+    },
+    {
+      "asset": "^VXN",
+      "other": "cboe_VXN",
+      "common": 4348,
+      "first": "2009-09-14",
+      "end": "2026-12-24",
+      "within_one_per_mille": 0.9960901563937442,
+      "over_one_percent": 8,
+      "max_error": 0.19595728450648786
+    },
+    {
+      "asset": "^VVIX",
+      "other": "cboe_VVIX",
+      "common": 5017,
+      "first": "2007-01-03",
+      "end": "2026-12-24",
+      "within_one_per_mille": 0.9982060992625075,
+      "over_one_percent": 2,
+      "max_error": 0.04532682840545965
+    }
+  ],
+  "discrepancies": 325,
+  "refresh_error": 0.0,
+  "refresh_ranks_changed": 0,
+  "passed": true,
+  "signals": 18500774,
+  "assets": 5927,
+  "v1_assets": 121,
+  "snapshot": "2026-12-25",
+  "recent": 6349701
+}

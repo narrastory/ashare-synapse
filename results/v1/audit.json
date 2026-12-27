@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "db_tables": 53,
+  "features": 120,
+  "mature_features": 114,
+  "rows": 18500774,
+  "securities": 5927,
+  "mature_STOCK_targets": 18033691,
+  "supervised_final_signals": {
+    "5": "2026-12-18",
+    "20": "2026-11-27",
+    "60": "2026-09-24"
+  },
+  "holdings": 5042,
+  "rebalance_periods": 20,
+  "recent_features": [
+    "open_ref",
+    "spot_turn",
+    "spot_bp",
+    "concepts",
+    "classifications",
+    "pledge_ratio"
+  ],
+  "snapshot": "2026-12-25",
+  "last_five_years": 6349701
+}

@@ -1,0 +1,274 @@
+{
+  "earning_yield": {
+    "observations": 6665064,
+    "latest": 5214
+  },
+  "book_yield": {
+    "observations": 6665064,
+    "latest": 5214
+  },
+  "sales_yield": {
+    "observations": 6664635,
+    "latest": 5213
+  },
+  "log_mv": {
+    "observations": 13975343,
+    "latest": 0
+  },
+  "turnover_v": {
+    "observations": 14272648,
+    "latest": 5213
+  },
+  "st_v": {
+    "observations": 14271714,
+    "latest": 5214
+  },
+  "turnover_m": {
+    "observations": 12302299,
+    "latest": 5211
+  },
+  "shares": {
+    "observations": 12302286,
+    "latest": 5211
+  },
+  "vr": {
+    "observations": 10932257,
+    "latest": 0
+  },
+  "div_yield": {
+    "observations": 7198032,
+    "latest": 0
+  },
+  "free_ratio": {
+    "observations": 10938132,
+    "latest": 0
+  },
+  "turn_free": {
+    "observations": 10941292,
+    "latest": 0
+  },
+  "upper_gap": {
+    "observations": 14076525,
+    "latest": 0
+  },
+  "lower_gap": {
+    "observations": 14076525,
+    "latest": 0
+  },
+  "open_ref": {
+    "observations": 239663,
+    "latest": 5576
+  },
+  "spot_turn": {
+    "observations": 5576,
+    "latest": 5576
+  },
+  "spot_bp": {
+    "observations": 5576,
+    "latest": 5576
+  },
+  "eps": {
+    "observations": 15831609,
+    "latest": 5576
+  },
+  "roe_tdx": {
+    "observations": 15831609,
+    "latest": 5576
+  },
+  "cash_ps": {
+    "observations": 15831609,
+    "latest": 5576
+  },
+  "current_ratio": {
+    "observations": 15831609,
+    "latest": 5576
+  },
+  "asset_turn": {
+    "observations": 15831609,
+    "latest": 5576
+  },
+  "rev_growth": {
+    "observations": 11463012,
+    "latest": 5575
+  },
+  "profit_growth": {
+    "observations": 11471517,
+    "latest": 5576
+  },
+  "roe_i": {
+    "observations": 11645751,
+    "latest": 5511
+  },
+  "gross_i": {
+    "observations": 11662516,
+    "latest": 5476
+  },
+  "cash_ratio": {
+    "observations": 1531905,
+    "latest": 5475
+  },
+  "ar_cash": {
+    "observations": 1529797,
+    "latest": 5470
+  },
+  "roe_f": {
+    "observations": 13541415,
+    "latest": 5147
+  },
+  "margin_f": {
+    "observations": 13607031,
+    "latest": 5177
+  },
+  "asset_growth": {
+    "observations": 12673141,
+    "latest": 0
+  },
+  "eps_growth": {
+    "observations": 13109367,
+    "latest": 0
+  },
+  "em_income_age": {
+    "observations": 17302824,
+    "latest": 5576
+  },
+  "margin_em": {
+    "observations": 17286983,
+    "latest": 5575
+  },
+  "cost_rate": {
+    "observations": 17258963,
+    "latest": 5575
+  },
+  "leverage": {
+    "observations": 17284790,
+    "latest": 5576
+  },
+  "inventory_pct": {
+    "observations": 16579239,
+    "latest": 5425
+  },
+  "cash_assets": {
+    "observations": 17060414,
+    "latest": 5576
+  },
+  "operating_cf": {
+    "observations": 16490040,
+    "latest": 5479
+  },
+  "investing_cf": {
+    "observations": 16458857,
+    "latest": 5478
+  },
+  "distributions_age": {
+    "observations": 11697007,
+    "latest": 3764
+  },
+  "cash10": {
+    "observations": 11213083,
+    "latest": 3726
+  },
+  "stock10": {
+    "observations": 11697007,
+    "latest": 3764
+  },
+  "last_dps": {
+    "observations": 8339215,
+    "latest": 3726
+  },
+  "st_status": {
+    "observations": 11181680,
+    "latest": 0
+  },
+  "halt_status": {
+    "observations": 11181680,
+    "latest": 0
+  },
+  "st_ref": {
+    "observations": 437701,
+    "latest": 0
+  },
+  "st_quant": {
+    "observations": 349921,
+    "latest": 0
+  },
+  "short_names_age": {
+    "observations": 3681089,
+    "latest": 522
+  },
+  "name_st": {
+    "observations": 3674712,
+    "latest": 521
+  },
+  "HS300": {
+    "observations": 922692,
+    "latest": 300
+  },
+  "ZZ500": {
+    "observations": 1525345,
+    "latest": 499
+  },
+  "selected_exposure": {
+    "observations": 87287,
+    "latest": 69
+  },
+  "concepts": {
+    "observations": 139283,
+    "latest": 5568
+  },
+  "classifications": {
+    "observations": 139308,
+    "latest": 5569
+  },
+  "limit_up_age": {
+    "observations": 1406892,
+    "latest": 250
+  },
+  "limit_event": {
+    "observations": 1406892,
+    "latest": 250
+  },
+  "lhb_age": {
+    "observations": 291881,
+    "latest": 242
+  },
+  "lhb_net": {
+    "observations": 291881,
+    "latest": 242
+  },
+  "seat_count": {
+    "observations": 291882,
+    "latest": 242
+  },
+  "seat_net": {
+    "observations": 291882,
+    "latest": 242
+  },
+  "suspension_event": {
+    "observations": 168252,
+    "latest": 46
+  },
+  "beta": {
+    "observations": 11979043,
+    "latest": 5205
+  },
+  "turn20": {
+    "observations": 12302317,
+    "latest": 5211
+  },
+  "illiq_q": {
+    "observations": 12296842,
+    "latest": 5212
+  },
+  "risk_notice": {
+    "observations": 45512,
+    "latest": 185
+  },
+  "forecast_sign": {
+    "observations": 9970,
+    "latest": 1
+  },
+  "pledge_ratio": {
+    "observations": 945,
+    "latest": 186
+  }
+}

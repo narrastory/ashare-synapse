@@ -1,0 +1,47 @@
+{
+  "version": "2.0",
+  "snapshot": {
+    "rows": 18500774,
+    "date": "2026-12-25",
+    "size": 2415407104,
+    "mtime": 1798267985313622700
+  },
+  "weights": {
+    "ai_v2/models/final/blend.json": "a494d620e92c06d0b319092f1b2f0a0cc634baece83d06be44803f4db8f76469",
+    "ai_v2/models/final/experts_143.json": "4dfdc6ca8d33d3558b248564223402a2066aed98a08d998cbfe422eb03b10661",
+    "ai_v2/models/final/experts_143.pt": "20a420a593ce4bf8448346ce01ffde07cab0ef16a13bc8c2fa32e36029f133cb",
+    "ai_v2/models/final/experts_2381.json": "dcc13a658a19774ea4c272a043972ab0844a75e5e58671d99697e5da7604a793",
+    "ai_v2/models/final/experts_2381.pt": "0192d12cd75bf2d0c2cb326a9035f04587072714053572b95918dd7163c41b70",
+    "ai_v2/models/final/experts_947.json": "b211e5fb515db174c0b5e7660e050cdd12135b912e99a1f2e7690ff5df5109d1",
+    "ai_v2/models/final/experts_947.pt": "0f9ce33f4fe97631acfaad741f0520cad169bf231ad4370193865665765c9ef2",
+    "ai_v2/models/final/hmm.json": "f4165b27dc8de4d0f59a5e9f70e3fa10999f0c0e11a3e996dea8988f90d443f3",
+    "ai_v2/models/final/macro.json": "a4415ec2e37af1dec56e15521a91732dc527718c390d73131f61f9c508516859",
+    "ai_v2/models/final/path.cbm": "12a2953bae1fe8d13efdd58cf7b5a92ae8348a3ebe6bc036bcd40a573351fba6",
+    "ai_v2/models/final/path.json": "8632077b924b79ccfe368226c9e1a03dd11624374c974f7e591a70ca759c2501",
+    "ai_v2/models/final/peer.cbm": "09570db7f242e5684d99566f2ac43425a7c0861eb82e7a3ed97a5ff6d5ee7e56",
+    "ai_v2/models/final/peer.json": "247d78a94552fdc9d94e56a732e205f4d1d9e5b079ca0d72d8fbc09733ee45da",
+    "ai_v2/models/final/reward.cbm": "8fcee278bc0664951cecd66f3ee6dfb770c402c8162d5c2054270f2c8404e78e",
+    "ai_v2/models/final/reward.json": "f210f9c1f6233ab9216564c7a6663d768983a7eaa3b561df3b63e3df877dd9f3",
+    "ai_v2/reference/models/final/encoder.pt": "d0c3cc34f1899d5a64ceea407bf0a694f8bc826a5d9b5110033a57a0a80c93de",
+    "ai_v2/reference/models/final/fusion.json": "b3ce8937da733523d98366462cf03161802f2e06ddfda17dbd0c512c56525f54",
+    "ai_v2/reference/models/final/manifest.json": "dac2d8bb244bff71bcdf94abb57ebe9111c16b1b0caa5bd5e0530b0d42584d1b",
+    "ai_v2/reference/models/final/market.json": "d1547c0feeedf064472f13b4dc65fae092e1845980c0bf671ac26a1b879134c2",
+    "ai_v2/reference/models/final/market.txt": "b50fc6de321e15c8ec61180f4974f8e24b278051db215b8e1ed68b88ac4ac077",
+    "ai_v2/reference/models/final/rank.json": "8cf0320ba69b9831acdfc6122caf0dd66d95cb4a262933dc06ca8b4940c9612d",
+    "ai_v2/reference/models/final/rank.ubj": "6214b0e7bff457e0caac7270c07800004bb6a1dd22d0dc76ba49d0d4bfe079a5",
+    "ai_v2/reference/models/final/risk.cbm": "bdd18b67eb8ecf9bf24003711721c66b02af6e60fcdde9407f6aae742c66946c",
+    "ai_v2/reference/models/final/risk.json": "d694cc3cd5520fed9165fc93ebd5b4e21b47cdec86093c8405bac74de1329a5d",
+    "ai_v2/reference/models/final/sector.json": "7d4914f21e0a889169578df6db50022accd79f5dc37d9627172194f3450de8f8",
+    "ai_v2/reference/models/final/sector.txt": "d968f9f4c9a58d3ebd48ebe05d64f5d00abe4f4cc9ae2c2de4ec18c511c28cd8",
+    "ai_v2/reference/models/final/tabular.json": "e1f8f88a7dbd1559b5f6416ba3ad61b8067879b1634aab6f5b9935416891a169",
+    "ai_v2/reference/models/final/tabular.pt": "fa53214e9328ac771189d9d958a94208c91cfad2de993d97d3ef2a4abcd6f016",
+    "ai_v2/reference/models/final/temporal.json": "4cb8abcf0ce7609e4d54baa336ff469cb7b8738cc13f9d112cc71f080ab61ead",
+    "ai_v2/reference/models/final/up.json": "06b5432c2a29713110ba9a6f9454dd762e740182ba202cf5514616cb67a4bba5",
+    "ai_v2/reference/models/final/up.txt": "bd4a02d4973d3a383ec5b80a41765cdba6c58a59a9348cfa573c761e7e3de4cc"
+  },
+  "formula": [
+    0.7,
+    0.15,
+    0.15
+  ]
+}
